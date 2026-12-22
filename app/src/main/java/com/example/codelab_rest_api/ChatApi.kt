@@ -38,7 +38,7 @@ interface ChatApiService {
 }
 
 object ChatClient {
-    private const val BASE_URL = "https://6781290a99784908c5159656.mockapi.io/apikelas/v1/"
+    private const val BASE_URL = "https://6b101298c997849d0c515965.mockapi.io/apikelas/v1/"
 
     val service: ChatApiService by lazy {
         Retrofit.Builder()
